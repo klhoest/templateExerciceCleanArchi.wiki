@@ -9,3 +9,4 @@ J'ai créé des test unitaires mais pas de test d'intégrations car je pense que
 * Je voulais aller plus loin avec mes injections de dépendances et les test unitaires mais il n'y avait pas assez de logique métier pour le justifier
 * Chez Europcar j'avais programmé l'upload offline avec la bibliothèque [android-priority-jobqueue](https://github.com/yigit/android-priority-jobqueue) mais cette bibliothèque est deprecated et à été remplacée par [android-workManager](https://developer.android.com/topic/libraries/architecture/workmanager?hl=en). Vous pouvez voir le travail que j'ai fait avec dans la branche **prefetch** mais elle ne compilera pas à cause d'un problème avec proguard.
 * Vous pouvez ignorer le warning "3rd party plugin might be the cause" qui apparait lors de la synchronisation gradle
+* **Le bouton back n'a pas été codé sur le fragment detail**
